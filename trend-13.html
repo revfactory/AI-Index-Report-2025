@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11월 7일 AI Trend - 아무말 대잔치</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1280px;
+            min-height: 100vh;
+            min-height: 720px;
+            margin: 0 auto;
+            position: relative;
+            overflow-x: hidden;
+        }
+        @media (max-width: 1280px) {
+            .slide-container {
+                width: 100%;
+            }
+        }
+        .gradient-sidebar {
+            background: linear-gradient(180deg, #3b82f6, #7c3aed);
+        }
+        @media (max-width: 768px) {
+            .sidebar-toggle {
+                display: block;
+                position: fixed;
+                top: 10px;
+                left: 10px;
+                z-index: 30;
+                background: rgba(255,255,255,0.8);
+                border-radius: 50%;
+                width: 40px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            }
+            .sidebar-mobile-hidden {
+                transform: translateX(-100%);
+            }
+            .sidebar-visible {
+                transform: translateX(0);
+            }
+        }
+        .bg-gradient-blue {
+            background: linear-gradient(135deg, #3b82f6, #7c3aed);
+        }
+        .trend-number {
+            font-size: 120px;
+            opacity: 0.1;
+            position: absolute;
+            top: -20px;
+            right: 30px;
+            font-weight: 800;
+        }
+        .news-card {
+            border-left: 4px solid #7c3aed;
+            background-color: white;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .news-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #3b82f6, #7c3aed);
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .badge-new {
+            background-color: #ef4444;
+            color: white;
+        }
+        .badge-update {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .badge-product {
+            background-color: #10b981;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container flex flex-col md:flex-row">
+        <!-- Mobile menu toggle -->
+        <button id="sidebarToggle" class="sidebar-toggle md:hidden">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar -->
+        <div id="sidebar" class="gradient-sidebar w-full md:w-16 flex flex-col items-center py-8 transition-transform duration-300 fixed md:relative md:translate-x-0 sidebar-mobile-hidden z-20 h-full md:h-auto">
+            <a href="main.html" class="text-white text-2xl mb-12 hover:opacity-80">
+                <i class="fas fa-brain"></i>
+            </a>
+            <a href="intro.html" class="text-white text-xl mb-4 opacity-50 hover:opacity-100">
+                <i class="fas fa-info-circle"></i>
+            </a>
+            <a href="trend.html" class="text-white text-xl mb-4 opacity-100 hover:opacity-100">
+                <i class="fas fa-list-ol"></i>
+            </a>
+            <a href="detail.html" class="text-white text-xl mb-4 opacity-50 hover:opacity-100">
+                <i class="fas fa-chart-line"></i>
+            </a>
+            <a href="final.html" class="text-white text-xl mb-4 opacity-50 hover:opacity-100">
+                <i class="fas fa-flag-checkered"></i>
+            </a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 bg-gray-50 flex flex-col">
+            <!-- Header -->
+            <div class="bg-gradient-blue text-white p-8 relative">
+                <div class="trend-number">13</div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-3xl font-bold mb-2">11월 7일 아무말 대잔치 🎉</h1>
+                        <p class="text-lg opacity-90">AI 트렌드 - 최신 소식과 혁신</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="flex-1 p-8 overflow-y-auto">
+                <div class="grid grid-cols-1 gap-6 max-w-6xl mx-auto">
+
+                    <!-- MagicPath -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-magic text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">MagicPath Chrome 확장 프로그램 출시</h3>
+                                    <span class="badge badge-new">NEW</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    MagicPath는 라이브 UI를 가져오기 위한 Chrome 확장 프로그램을 출시했습니다.
+                                </p>
+                                <a href="https://x.com/minchoi/status/1986272323540766813" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    자세히 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kimi K2 -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-chart-line text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">중국이 오픈소스 AI를 선도</h3>
+                                    <span class="badge badge-new">HOT</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    <strong>Kimi K2 Thinking</strong>은 다양한 벤치마크에서 훨씬 저렴한 비용으로 GPT-5와 Claude 4.5 Sonnet을 제치고 1위를 차지했습니다.
+                                </p>
+                                <div class="bg-indigo-50 p-4 rounded-lg">
+                                    <p class="text-sm text-gray-700">
+                                        <i class="fas fa-trophy text-yellow-500 mr-2"></i>
+                                        가성비와 성능 모두에서 글로벌 선두 모델들을 앞서가고 있습니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Character Replacement -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-video text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">비디오 캐릭터 교체 기술 발전</h3>
+                                    <span class="badge badge-update">UPDATE</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    비디오 캐릭터 교체 기술이 더욱 완벽해지고 있습니다. AI 기반 비디오 편집의 새로운 가능성을 제시합니다.
+                                </p>
+                                <a href="https://x.com/higgsfield_ai/status/1986537950268801106" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    데모 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unitree -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-robot text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">유니트리 - 아바타의 시대</h3>
+                                    <span class="badge badge-new">NEW</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    유니트리가 로봇 아바타 기술을 공개하며 아바타 시대가 성큼 다가왔습니다.
+                                </p>
+                                <a href="https://x.com/UnitreeRobotics/status/1986329686251872318" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    영상 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nano Banana + Veo 3 + n8n -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-cogs text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">AI 마케팅 자동화 워크플로우</h3>
+                                    <span class="badge badge-product">WORKFLOW</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    나노 바나나 + Veo 3 + n8n 조합으로 제품 마케팅 영상을 자동으로 생성합니다.
+                                </p>
+                                <div class="bg-gray-50 p-4 rounded-lg space-y-2 text-sm">
+                                    <p class="flex items-start">
+                                        <i class="fas fa-arrow-right text-indigo-600 mr-2 mt-1"></i>
+                                        <span>n8n 양식에 제품 이미지 1개 업로드</span>
+                                    </p>
+                                    <p class="flex items-start">
+                                        <i class="fas fa-arrow-right text-indigo-600 mr-2 mt-1"></i>
+                                        <span>나노 바나나가 20~50가지 시각적 변형 자동 생성</span>
+                                    </p>
+                                    <p class="flex items-start">
+                                        <i class="fas fa-arrow-right text-indigo-600 mr-2 mt-1"></i>
+                                        <span>각 변형이 Veo 3로 비디오 생성</span>
+                                    </p>
+                                    <p class="flex items-start">
+                                        <i class="fas fa-arrow-right text-indigo-600 mr-2 mt-1"></i>
+                                        <span>AI가 언박싱, 데모, 추천사 등 자연스러운 UGC 시나리오 생성</span>
+                                    </p>
+                                    <p class="flex items-start">
+                                        <i class="fas fa-arrow-right text-indigo-600 mr-2 mt-1"></i>
+                                        <span>비디오는 Box에 자동 저장</span>
+                                    </p>
+                                </div>
+                                <a href="https://x.com/mikefutia/status/1986097729894842781" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center mt-3">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    워크플로우 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Opal -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fab fa-google text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">Google Opal 160개국으로 확장</h3>
+                                    <span class="badge badge-update">EXPANSION</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    Google Opal이 전 세계 160개국으로 서비스를 확장했습니다.
+                                </p>
+                                <a href="https://blog.google/technology/google-labs/opal-expansion-160/" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    공식 발표 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- OpenAI Apps -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-puzzle-piece text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">OpenAI Apps 추가</h3>
+                                    <span class="badge badge-product">INTEGRATION</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    OpenAI 앱 생태계에 새로운 파트너가 추가되었습니다:
+                                </p>
+                                <div class="flex flex-wrap gap-3">
+                                    <div class="bg-indigo-50 px-4 py-2 rounded-lg">
+                                        <p class="font-semibold text-gray-800">Onepeloton</p>
+                                        <p class="text-xs text-gray-600">실내용 자전거·러닝머신과 라이브/온디맨드 운동 수업 구독 서비스</p>
+                                    </div>
+                                    <div class="bg-indigo-50 px-4 py-2 rounded-lg">
+                                        <p class="font-semibold text-gray-800">Tripadvisor</p>
+                                        <p class="text-xs text-gray-600">여행 정보 및 리뷰 플랫폼</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google TPU -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-microchip text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">Google 7세대 TPU 아이언우드 출시</h3>
+                                    <span class="badge badge-new">HARDWARE</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    Google이 차세대 TPU 아이언우드를 출시했습니다.
+                                </p>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-3">
+                                    <div class="bg-blue-50 p-3 rounded-lg">
+                                        <p class="text-sm font-semibold text-gray-800 mb-1">
+                                            <i class="fas fa-arrow-up text-blue-600 mr-2"></i>
+                                            TPU v5p 대비
+                                        </p>
+                                        <p class="text-2xl font-bold text-blue-600">10배</p>
+                                        <p class="text-xs text-gray-600">최대 성능 향상</p>
+                                    </div>
+                                    <div class="bg-purple-50 p-3 rounded-lg">
+                                        <p class="text-sm font-semibold text-gray-800 mb-1">
+                                            <i class="fas fa-arrow-up text-purple-600 mr-2"></i>
+                                            TPU v6e 대비
+                                        </p>
+                                        <p class="text-2xl font-bold text-purple-600">4배+</p>
+                                        <p class="text-xs text-gray-600">칩당 성능 향상</p>
+                                    </div>
+                                </div>
+                                <a href="https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads?hl=en" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    기술 사양 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Gemini -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-map-marked-alt text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">Google Maps에 Gemini 통합</h3>
+                                    <span class="badge badge-update">AI INTEGRATION</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    Google Maps에 Gemini AI가 통합되어 더욱 스마트한 내비게이션을 제공합니다.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <a href="https://x.com/sundarpichai/status/1986119293914792338" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                        <i class="fab fa-twitter mr-2"></i>
+                                        CEO 발표
+                                    </a>
+                                    <span class="text-gray-400">|</span>
+                                    <a href="https://x.com/googlemaps/status/1986126013127164210" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                        <i class="fab fa-twitter mr-2"></i>
+                                        공식 계정
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Anthropic MCP -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-tools text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">Anthropic, 더 효율적인 AI 에이전트 구축</h3>
+                                    <span class="badge badge-update">OPTIMIZATION</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    Anthropic이 MCP(Model Context Protocol)를 통해 AI 에이전트의 효율성을 크게 개선했습니다.
+                                </p>
+                                <div class="bg-yellow-50 p-4 rounded-lg mb-3">
+                                    <p class="text-sm text-gray-700">
+                                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                                        에이전트가 수백, 수천 개의 도구를 연결할 때 모든 도구 정의를 미리 로드하는 방식은 속도를 저하시키고 비용을 증가시킵니다.
+                                        새로운 접근 방식으로 이를 해결했습니다.
+                                    </p>
+                                </div>
+                                <a href="https://www.anthropic.com/engineering/code-execution-with-mcp" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    엔지니어링 블로그 읽기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- METR Long Task -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-clock text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">AI의 장기 작업 완료 능력 측정</h3>
+                                    <span class="badge badge-update">RESEARCH</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    METR이 AI 모델의 장기 작업 완료 능력을 측정하는 새로운 벤치마크를 발표했습니다.
+                                </p>
+                                <div class="bg-gray-50 p-4 rounded-lg mb-3">
+                                    <p class="text-sm text-gray-700 mb-2">
+                                        <strong>측정 방식:</strong>
+                                    </p>
+                                    <ul class="text-sm text-gray-600 space-y-1 ml-4">
+                                        <li>• X축: 주력 LLM의 출시일</li>
+                                        <li>• Y축: 해당 LLM이 50% 성공률을 보이는 소프트웨어 엔지니어링 작업을 인간이 해결하는 데 걸리는 시간</li>
+                                    </ul>
+                                </div>
+                                <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    연구 결과 보기
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Claude Code Web -->
+                    <div class="news-card p-6">
+                        <div class="flex items-start gap-4">
+                            <div class="icon-box flex-shrink-0">
+                                <i class="fas fa-code text-white text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-800">Anthropic, Claude Code Web 버전 출시</h3>
+                                    <span class="badge badge-new">FREE ACCESS</span>
+                                </div>
+                                <p class="text-gray-600 mb-3">
+                                    Anthropic이 Claude Code의 웹 버전을 출시하고 11월 5일부터 일시적으로 무료 사용을 오픈했습니다.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <a href="https://www.claude.com/blog/claude-code-on-the-web" target="_blank" class="text-indigo-600 hover:text-indigo-800 text-sm flex items-center">
+                                        <i class="fas fa-blog mr-2"></i>
+                                        블로그 포스트
+                                    </a>
+                                    <span class="text-gray-400">|</span>
+                                    <a href="https://claude.ai/code" target="_blank" class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm px-4 py-1 rounded-full flex items-center">
+                                        <i class="fas fa-external-link-alt mr-2"></i>
+                                        무료로 사용해보기
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Footer Navigation -->
+            <div class="p-4 flex justify-between items-center bg-gray-100 border-t border-gray-200">
+                <a href="trend.html" class="text-indigo-600 hover:text-indigo-800 font-medium flex items-center">
+                    <i class="fas fa-arrow-left mr-2"></i> 목록으로
+                </a>
+                <div class="text-gray-500">
+                    <span class="font-medium">13</span> / 13
+                </div>
+                <a href="final.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-6 rounded-full transition-all flex items-center">
+                    마무리 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <script>
+        // 모바일 사이드바 토글
+        document.addEventListener('DOMContentLoaded', function() {
+            const sidebarToggle = document.getElementById('sidebarToggle');
+            const sidebar = document.getElementById('sidebar');
+
+            if (sidebarToggle && sidebar) {
+                sidebarToggle.addEventListener('click', function() {
+                    sidebar.classList.toggle('sidebar-mobile-hidden');
+                    sidebar.classList.toggle('sidebar-visible');
+                });
+
+                // 사이드바 외부 클릭 시 닫기
+                document.addEventListener('click', function(e) {
+                    if (!sidebar.contains(e.target) && !sidebarToggle.contains(e.target) && window.innerWidth < 768) {
+                        sidebar.classList.add('sidebar-mobile-hidden');
+                        sidebar.classList.remove('sidebar-visible');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
